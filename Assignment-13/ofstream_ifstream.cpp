@@ -1,34 +1,32 @@
 #include <iostream>
 #include <fstream>
-#include <string>
 using namespace std;
 
-void addStudent(string name, int roll, string div, string batch) {
-    ofstream file("students.txt", ios::app);
-    file << name << " " << roll << " " << div << " " << batch << endl;
-    file.close();
-}
-
-void showStudents() {
-    ifstream file("students.txt");
-    int roll;
-    string name, div, batch;
-
-    file >> name >> roll >> div >> batch;
-    cout << name << "  " << roll << "  " << div << "  " << batch << endl;
-
-    file >> name >> roll >> div >> batch;
-    cout << name << "  " << roll << "  " << div << "  " << batch << endl;
-
-    file.close();
-}
-
 int main() {
+    string name = "Garv";
+    int rollno = 32;
+    float marks = 85.5;
 
-    addStudent("Aarav", 101, "A", "B1");
-    addStudent("Diya", 102, "A", "B1");
+    ofstream fout("student.txt", ios::out);
 
-    showStudents();
+    fout << name << endl;
+    fout << rollno << endl;
+    fout << marks << endl;
+
+    fout.close();
+
+    cout << "Student records saved successfully.\n";
+
+    ifstream fin("student.txt", ios::in);
+
+    fin >> name >> rollno >> marks;
+
+    cout << "\nStudent Details\n";
+    cout << "Name: " << name << endl;
+    cout << "Roll Number: " << rollno << endl;
+    cout << "Marks: " << marks << endl;
+
+    fin.close();
 
     return 0;
 }

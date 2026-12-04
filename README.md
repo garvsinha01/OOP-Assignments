@@ -45,3 +45,17 @@ Assignmnet-10 :- A data analysis application compares different types of values,
 Assignmnet-11 :- A scheduling application frequently exchanges values such as employee IDs, room numbers, and task priorities during resource allocation. Design a reusable function that performs the swap operation for different types of data. DATE- 27/11/26.
 
 Assignment-12 :- An educational software system stores different kinds of information, including integers, decimal values, and text. Design a generic class that can store and display data without creating separate classes for each data type. DATE- 4/12/26.
+
+# UNIT 5-
+
+Assignmnet-13 :- A college intends to preserve student information even after the application is closed.
+Design a module that stores student records permanently in a file and retrieves them
+whenever required. DATE- 4/12/26.
+
+Assignmnet-14 :- An organization wants to keep employee information available across multiple sessions.
+Develop a module that records employee details in a file and displays them whenever
+requested by the HR department. DATE- 4/12/26.
+
+Assignmnet-15 :- A digital document management system needs to create, update, and access files based on
+different user operations. Design a module that performs these tasks by selecting
+appropriate file modes for each operation. DATE- 4/12/26.

@@ -1,35 +1,32 @@
 #include <iostream>
 #include <fstream>
-#include <string>
 using namespace std;
 
-void addEmployee(int id, string name, string dept, double salary) {
-    ofstream file("employees.txt", ios::app);
-    file << id << " " << name << " " << dept << " " << salary << endl;
-    file.close();
-}
-
-void showEmployees() {
-    ifstream file("employees.txt");
-    int id;
-    string name, dept;
-    double salary;
-
-    file >> id >> name >> dept >> salary;
-    cout << id << "  " << name << "  " << dept << "  " << salary << endl;
-
-    file >> id >> name >> dept >> salary;
-    cout << id << "  " << name << "  " << dept << "  " << salary << endl;
-
-    file.close();
-}
-
 int main() {
+    string name = "Garv";
+    int id = 32;
+    float salary = 225000;
 
-    addEmployee(201, "Rohan", "HR", 45000);
-    addEmployee(202, "Meera", "IT", 60000);
+    ofstream fout("employee.txt", ios::out);
 
-    showEmployees();
+    fout << name << endl;
+    fout << id << endl;
+    fout << salary << endl;
+
+    fout.close();
+
+    cout << "Employee details saved successfully.\n";
+
+    ifstream fin("employee.txt", ios::in);
+
+    fin >> name >> id >> salary;
+
+    cout << "\nEmployee Details\n";
+    cout << "Name: " << name << endl;
+    cout << "ID: " << id << endl;
+    cout << "Salary: " << salary << endl;
+
+    fin.close();
 
     return 0;
 }
